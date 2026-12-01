@@ -53,3 +53,8 @@ The model predicts whether the input MRI image belongs to the tumor or non-tumor
 Disclaimer
 
 This project is developed for educational purposes only and is not intended for medical diagnosis.
+## Trained Model
+
+Download BrainTumor.h5:
+
+[Click here to download the trained model](https://drive.google.com/file/d/1WwgdMj-SmuS9-B304f1klVd4AGqqysFY/view?usp=drivesdk)
